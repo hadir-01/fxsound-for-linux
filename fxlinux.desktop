@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=FxLinux
+GenericName=Audio Enhancer
+Comment=System-wide audio enhancer (FxSound-style) for PipeWire
+Exec=@EXEC@
+Icon=audio-speakers
+Terminal=false
+Categories=AudioVideo;Audio;Mixer;
+Keywords=equalizer;bass;audio;fxsound;
