@@ -63,7 +63,6 @@ Settings are saved in `~/.config/fxlinux/settings.json`.
 
 ## Notes and limits
 
-- **Status: not run on a live system yet.** The config generator is checked by `tests/check_config.py`. The window, the PipeWire engine and the limiter plugin have not been run. If something fails, `docs/TROUBLESHOOTING.md` says where the log is.
 - Dynamic Boost is a limiter, not a smart loudness processor. At high settings the sound gets denser and can distort. Without the plugin installed the app falls back to turning the output down, so strong presets come out quieter than with the switch off.
 - Ambience is a short echo, not a reverb.
 - Every slider change restarts the engine, so there can be a brief gap in the sound.
